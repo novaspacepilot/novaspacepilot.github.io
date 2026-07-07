@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova — FAQ</title>
+  <meta name="description" content="Frequently asked questions about Nova, the one-tap arcade rocket game for iOS." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="dot"></span>NOVA</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    <h1>Frequently asked questions</h1>
+    <p class="updated">Everything you need to know about playing Nova.</p>
+
+    <details open>
+      <summary>How do I play?</summary>
+      <div class="answer">
+        Tap the screen to start, then tap to boost your rocket upward. Gravity constantly
+        pulls you down, so time your taps to thread the gaps between asteroid barriers. You
+        score a point each time you clear a barrier. Hitting an asteroid — or flying off the
+        top or bottom of the screen — ends the run.
+      </div>
+    </details>
+
+    <details>
+      <summary>How much does Nova cost?</summary>
+      <div class="answer">
+        Nova is free to play. There are no in-app purchases, subscriptions, or ads.
+      </div>
+    </details>
+
+    <details>
+      <summary>Do I need an account or sign-up?</summary>
+      <div class="answer">
+        No. There's no account and no sign-up. You can play immediately. If you're signed
+        in to Apple Game Center, your scores can be submitted to the global leaderboard —
+        that's handled entirely by Apple and is optional.
+      </div>
+    </details>
+
+    <details>
+      <summary>How are high scores and leaderboards saved?</summary>
+      <div class="answer">
+        Your best score is stored locally on your device. If you use Game Center, scores are
+        also submitted to Apple's leaderboard so you can compare with other players. Nova
+        does not run its own servers or store your scores anywhere else.
+      </div>
+    </details>
+
+    <details>
+      <summary>Why isn't the leaderboard working?</summary>
+      <div class="answer">
+        Leaderboards require you to be signed in to Game Center (Settings → Game Center on
+        your device) and to have an internet connection. If you're offline or not signed in,
+        you can still play and your local best score will keep updating.
+      </div>
+    </details>
+
+    <details>
+      <summary>The game has no sound / haptics. What's wrong?</summary>
+      <div class="answer">
+        Nova respects your device's mute switch, so flip it off to hear the background music
+        and engine sounds. Haptic feedback (the crash "thud") only works on a physical iPhone
+        with vibration enabled — it won't fire on iPad or in the Simulator.
+      </div>
+    </details>
+
+    <details>
+      <summary>What devices does Nova support?</summary>
+      <div class="answer">
+        Nova runs on iPhone with iOS 16 or later. The game is played in portrait orientation.
+      </div>
+    </details>
+
+    <details>
+      <summary>Does Nova collect my data?</summary>
+      <div class="answer">
+        No. Nova has no analytics, no ads, and no third-party tracking. The only data leaving
+        your device is your score submitted to Apple Game Center, and only if you use it. See
+        our <a href="privacy.html">privacy policy</a> for the full details.
+      </div>
+    </details>
+
+    <details>
+      <summary>How can I get in touch?</summary>
+      <div class="answer">
+        For questions, bug reports, or feedback, email
+        <a href="mailto:philippebaier@gmail.com">philippebaier@gmail.com</a>.
+      </div>
+    </details>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div>© <span id="year">2026</span> Nova</div>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="faq.html">FAQ</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
