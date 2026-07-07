@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova — Contact</title>
+  <meta name="description" content="Get in touch about Nova — questions, bug reports, and feedback." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="dot"></span>NOVA</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    <h1>Get in touch</h1>
+    <p class="updated">Questions, bug reports, or feedback about Nova? Send us a message and we'll get back to you.</p>
+
+    <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <!-- Web3Forms access key (tied to your email, not a domain) -->
+      <input type="hidden" name="access_key" value="3cc0e0f7-2a8a-4c5c-9622-5368a928743c" />
+      <input type="hidden" name="subject" value="New message from the Nova website" />
+      <input type="hidden" name="from_name" value="Nova Website" />
+
+      <!-- Honeypot spam trap: bots fill this, humans never see it -->
+      <div class="hp" aria-hidden="true">
+        <label>Leave this field empty
+          <input type="text" name="botcheck" tabindex="-1" autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required autocomplete="name" />
+      </div>
+
+      <div class="field">
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" required autocomplete="email"
+               placeholder="so we can reply to you" />
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required placeholder="How can we help?"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-blue">Send message</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div>© <span id="year">2026</span> Nova</div>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.className = 'form-status';
+      status.textContent = 'Sending…';
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form),
+        });
+        const data = await res.json();
+        if (res.ok) {
+          status.className = 'form-status ok';
+          status.textContent = 'Thanks! Your message has been sent.';
+          form.reset();
+        } else {
+          status.className = 'form-status err';
+          status.textContent = data.message || 'Something went wrong. Please try again.';
+        }
+      } catch (err) {
+        status.className = 'form-status err';
+        status.textContent = 'Network error. Please try again later.';
+      }
+    });
+  </script>
+</body>
+</html>
