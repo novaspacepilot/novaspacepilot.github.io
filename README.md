@@ -1,6 +1,7 @@
 # Nova — Website
 
-Official website for **Nova**, a one-tap arcade rocket game for iOS. Hosts the homepage,
+Official website for **Nova: Space Pilot**, a hold-to-thrust space-flying game for iOS built
+around piloting, fuel management, and the stardust/Hangar ship economy. Hosts the homepage,
 FAQ, and privacy policy required for the App Store submission.
 
 ---
@@ -59,13 +60,18 @@ Plain static HTML/CSS — **no build step, no dependencies, no framework.** Just
 
 ## Content summary
 
-**Homepage** — positions Nova as "a fast-paced, one-tap arcade game for iOS." Six feature
-cards: one-tap controls, hand-drawn galaxy, rising difficulty, Game Center leaderboards,
-tactile/haptic feedback, privacy-first.
+**Homepage** — positions Nova as a space-flying game built on three interlocking systems:
+hold-to-thrust piloting, fuel management, and the stardust economy. Six feature cards:
+hold-to-thrust piloting, fuel management, the stardust economy, 5 unlockable ships, the
+hand-drawn galaxy, and Game Center leaderboards. Matches the App Store description in
+`STORE.md` (in the app repo) so the listing and site tell the same story — this framing is
+also what the app's 4.3(a) resubmission leans on, so keep the site and the App Store copy in
+sync going forward.
 
-**FAQ** — how to play, cost (free, no IAP/ads), no account required, local + Game Center
-score storage, leaderboard troubleshooting, sound/haptics notes, device support (iPhone,
-iOS 16+, portrait), data collection, and contact.
+**FAQ** — how to play (hold-to-thrust, fuel, stardust), what stardust/the Hangar are, cost
+(free, no IAP/ads), no account required, local + Game Center score storage, leaderboard
+troubleshooting, sound/haptics notes, device support (iPhone, iOS 16+, portrait), data
+collection, and contact.
 
 **Privacy policy** (accurate to the actual app):
 - No personal data collected; no ads, analytics, or third-party tracking/SDKs.
